@@ -1,0 +1,58 @@
+/* p{color: #30044b;} */
+
+/* .textFormat {font-size: 30px;color: #229966} */
+
+/* GoogleFonts雲端字體 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300&display=swap');
+
+:root,
+[data-bs-theme=light] {
+  --bs-dark-rgb: 24, 33, 35;
+}
+
+/* 變更根元素大小 */
+html {font-size: 20px;}
+
+/* GoogleFonts雲端字體，如果是微軟系統則使用微軟正黑體（練習加，平時不用） */
+/* Bootstrap本身有設定非襯線字體了，通常不用再設 */
+body {font-family: "微軟正黑體", "Noto Sans TC", sans-serif;}
+
+/* 標題一級的文字大小 */
+h1 {font-size: 2rem;}
+
+/* 標題二級的文字設定，選取器是標籤，影響整體 */
+h2 {font-size: 1.8rem; font-weight:800; color: rgb(21, 13, 3);}
+
+/* 選取器是類別，影響個別，需手動套用 */
+.h2-costom-pink {font-size: 3rem;font-weight: 800; color: rgb(255, 0, 195);}
+
+/* 段落間距 */
+p {margin-top: 0; margin-bottom: 0.5rem;}
+
+/* 自訂card邊框顏色及粗細 */
+.card {
+  --bs-card-title-color:rgb(28, 27, 27);
+  --bs-card-border-width:1px;
+  --bs-card-border-color:rgb(169, 169, 169);
+}
+
+/* 局部文字色彩 */
+.text-orange {
+  color: #f6620d;
+}
+
+/* 自訂項目清單的符號 */
+.listCircle {list-style-type: circle;}
+
+/* 自訂編號清單的編號 */
+.listRoman {list-style-type: lower-alpha;}
+
+/* 第五頁學琴常見問題piano-fag.html，取消邊框，以類別作為選取器 */
+.card-no-border00 {
+  border:none;
+}
+
+/* 把全站的h5級標題都加粗 */
+h5 {
+  font-weight: 600;
+}
